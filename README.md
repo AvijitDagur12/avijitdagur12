@@ -1,16 +1,19 @@
-## Hi there 👋
+# AVIJIT DAGUR
 
-<!--
-**AvijitDagur12/avijitdagur12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Developer in Progress · AI & Full-Stack Enthusiast
 
-Here are some ideas to get you started:
+Building ideas into meaningful digital experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I’m a Computer Science student passionate about software engineering, modern web technologies, and AI-powered applications.
+
+- 💻 Exploring **Python, SQL, React.js & JavaScript**
+- 🤖 Interested in **Artificial Intelligence & Machine Learning**
+- 🚀 Building practical projects and exploring new technologies
+- 🌱 Focused on continuous learning and becoming a better engineer
+
+---
+
+### TECH STACK
+
+`Python` `SQL` `JavaScript` `React.js` `HTML5` `CSS3` `Git` `GitHub`
+
