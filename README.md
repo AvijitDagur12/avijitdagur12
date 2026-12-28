@@ -1,24 +1,26 @@
- <!-- GitHub Profile README -->
+<!-- GitHub Profile README -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=190&section=header&text=AVIJIT%20DAGUR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENTHUSIAST&descSize=15&descAlignY=68" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0F2027,50:203A43,100:2C5364&height=200&section=header&text=AVIJIT%20DAGUR&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=45&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENTHUSIAST&descSize=15&descAlignY=68" width="100%" />
 
-<a href="https://readme-typing-svg.demolab.com">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=38BDF8&center=true&vCenter=true&width=600&lines=Turning+Ideas+into+Intelligent+Digital+Experiences;Software+Engineer+in+the+Making;Building+%2C+Learning+%26+Growing+Every+Day" />
-</a>
 
-<p>
+<br/>
+
 <a href="https://www.linkedin.com/in/avijitdagur-ab28b2362"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://avijitdagurcse.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
 <a href="mailto:avijitdagur80@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-</p>
 
 </div>
 
+<br/>
+
 ---
 
-## 01. ABOUT ME
+<div align="center">
+
+## 01 · ABOUT ME
 
 ### Software Engineer in the Making
 
@@ -31,9 +33,13 @@ I completed my **Diploma in Computer Science & Engineering in 2025** and am curr
 - Focused on strengthening programming and problem-solving skills.
 - Always learning, experimenting and building.
 
+</div>
+
 ---
 
-## 02. TECHNICAL SKILLS
+<div align="center">
+
+## 02 · TECHNICAL SKILLS
 
 ### Programming Languages
 <p>
@@ -63,32 +69,39 @@ I completed my **Diploma in Computer Science & Engineering in 2025** and am curr
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
+</div>
+
 ---
 
-## 03. CURRENT LEARNING
+<div align="center">
+
+## 03 · CURRENT LEARNING
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" align="center">
 <h3>Python Development</h3>
 <p>Advanced Python, OOP, problem-solving and writing reusable code.</p>
 </td>
-<td width="50%">
+<td width="50%" align="center">
 <h3>Full-Stack Development</h3>
 <p>Developing frontend skills and exploring backend technologies.</p>
 </td>
 </tr>
 </table>
 
----
+</div>
 
-## 04. GITHUB ANALYTICS
+---
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=avijitdagur12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+## 04 · GITHUB ANALYTICS
 
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=avijitdagur12&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avijitdagur12&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=avijitdagur12&theme=tokyonight&hide_border=true" />
 
@@ -96,9 +109,9 @@ I completed my **Diploma in Computer Science & Engineering in 2025** and am curr
 
 ---
 
-## 05. LET'S CONNECT
-
 <div align="center">
+
+## 05 · LET'S CONNECT
 
 <a href="https://www.linkedin.com/in/avijitdagur-ab28b2362"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://avijitdagurcse.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -108,7 +121,8 @@ I completed my **Diploma in Computer Science & Engineering in 2025** and am curr
 
 **THINK → BUILD → LEARN → EVOLVE**
 
+<br/>
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=100&section=footer" width="100%" />
 
 </div>
-
