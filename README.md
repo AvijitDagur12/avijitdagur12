@@ -1,114 +1,79 @@
-<!-- ======================================= -->
-<!--              HERO SECTION              -->
-<!-- ======================================= -->
-
 <div align="center">
 
-# ✨ AVIJIT DAGUR
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C9FF&height=220&section=header&text=AVIJIT%20DAGUR&fontSize=65&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENTHUSIAST&descAlignY=65&descSize=17" />
 
-### 💻 Software Engineer | 🤖 AI Enthusiast
+### Building ideas. Exploring intelligence. Engineering possibilities.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Turning+Ideas+into+Intelligent+Digital+Experiences;Building+Modern+Web+Applications;Exploring+AI+%26+Emerging+Technologies;Always+Learning.+Always+Building." alt="Typing SVG" />
-
-<p>
-  <a href="https://github.com/avijitdagur12">
-    <img src="https://komarev.com/ghpvc/?username=avijitdagur12&label=PROFILE+VIEWS&color=blueviolet&style=for-the-badge" />
-  </a>
-</p>
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/avijit-dagur-ab28b2362)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://avijitdagurcse.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avijitdagur80@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/avijit-dagur-ab28b2362)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-8A2BE2?style=flat-square&logo=vercel&logoColor=white)](https://avijitdagurcse.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:avijitdagur80@gmail.com)
 
 </div>
 
 ---
 
-<!-- ======================================= -->
-<!--               ABOUT ME                 -->
-<!-- ======================================= -->
+<h2 align="center">01 / THE DEVELOPER</h2>
 
-## 🧑‍💻 About Me
+I'm **Avijit Dagur**, a Computer Science & Engineering student interested in building software that makes ideas useful.
 
-Hello! I'm **Avijit Dagur**, a Computer Science & Engineering student passionate about software engineering, AI and modern technology.
+My journey is driven by curiosity, continuous experimentation and an interest in how software engineering and artificial intelligence can shape the future.
 
-I enjoy transforming ideas into practical applications, exploring innovative technologies and continuously improving my development skills.
-
-- 🎓 Diploma in Computer Science & Engineering — Completed 2025
-- 🎓 B.Tech in Computer Science & Engineering — Currently pursuing
-- 💡 Interested in Software Engineering and AI-powered applications
-- 🚀 Focused on building meaningful real-world solutions
-- 🌱 Always learning, experimenting and growing.
+- 🎓 Diploma in CSE — 2025
+- 🎓 Currently pursuing B.Tech in CSE
+- 💻 Exploring software engineering and full-stack development
+- 🤖 Interested in AI and intelligent applications
+- 🧩 Enjoy solving problems and learning through building
 
 ---
 
-<!-- ======================================= -->
-<!--               TECH STACK               -->
-<!-- ======================================= -->
+<h2 align="center">02 / TECHNOLOGY STACK</h2>
 
-## ⚡ Tech Arsenal
+<div align="center">
 
-### 💻 Programming Languages
+**LANGUAGES**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,java,js,mysql&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
 
-### 🌐 Frontend Development
+**FRONTEND DEVELOPMENT**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=react,html,css&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 
-### 🛠️ Tools & Technologies
+**TOOLS & PLATFORMS**
 
-<p align="center">
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
-</p>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 
-### 🤖 AI & Emerging Technologies
+**EXPLORING**
 
-<p align="center">
+<img src="https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Machine_Learning-00A98F?style=for-the-badge&logo=tensorflow&logoColor=white" />
 
-![Artificial Intelligence](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=for-the-badge&logo=openai&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-00BFA6?style=for-the-badge&logo=tensorflow&logoColor=white)
-
-</p>
+</div>
 
 ---
 
-<!-- ======================================= -->
-<!--             CURRENTLY LEARNING         -->
-<!-- ======================================= -->
+<h2 align="center">03 / CURRENT FOCUS</h2>
 
-## 🌱 Currently Exploring
+<div align="center">
 
-<table>
-<tr>
-<td width="50%" align="center">
+| AREA | EXPLORATION |
+|:---:|:---|
+| 🐍 Python | Advanced Python & OOP |
+| 🌐 Web | Full-Stack Development |
+| 🤖 AI | Artificial Intelligence |
+| 🧠 Engineering | Problem Solving |
 
-### 🐍 Python Development
-
-Advanced Python, OOP and problem-solving.
-
-</td>
-<td width="50%" align="center">
-
-### 🌐 Full-Stack Development
-
-Modern frontend and backend development.
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
-<!-- ======================================= -->
-<!--             GITHUB STATISTICS          -->
-<!-- ======================================= -->
-
-## 📊 GitHub Analytics
+<h2 align="center">04 / GITHUB ACTIVITY</h2>
 
 <div align="center">
 
@@ -116,54 +81,30 @@ Modern frontend and backend development.
 
 <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=avijitdagur12&layout=compact&theme=tokyonight&hide_border=true" />
 
-<br/>
+<br/><br/>
 
-<img width="80%" src="https://streak-stats.demolab.com?user=avijitdagur12&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<!-- ======================================= -->
-<!--              CONTRIBUTIONS             -->
-<!-- ======================================= -->
-
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/avijitdagur12/avijitdagur12/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake Animation" />
+<img width="75%" src="https://streak-stats.demolab.com?user=avijitdagur12&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-<!-- ======================================= -->
-<!--              CONNECT                   -->
-<!-- ======================================= -->
-
-## 🤝 Let's Connect
+<h2 align="center">05 / LET'S CONNECT</h2>
 
 <div align="center">
 
-**Interested in technology, collaboration and building something meaningful?**
+Have an interesting idea or want to connect?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/avijit-dagur-ab28b2362)
+[![Portfolio](https://img.shields.io/badge/My_Portfolio-7B2FF7?style=for-the-badge&logo=vercel&logoColor=white)](https://avijitdagurcse.vercel.app/)
+[![Email](https://img.shields.io/badge/Let's_Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avijitdagur80@gmail.com)
 
-[![Portfolio](https://img.shields.io/badge/Visit_My_Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://avijitdagurcse.vercel.app/)
+<br/>
 
-[![Gmail](https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:avijitdagur80@gmail.com)
+### `THINK → BUILD → LEARN → REPEAT`
 
-</div>
+*The journey is just getting started.*
 
----
-
-<div align="center">
-
-### ✨ Code. Create. Innovate. Evolve.
-
-*Building today. Innovating for tomorrow.*
-
-**Thanks for visiting my profile!** 💙
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,50:2575FC,100:6A11CB&height=110&section=footer" />
 
 </div>
