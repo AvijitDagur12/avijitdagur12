@@ -3,7 +3,7 @@
 
 # ⚡ Building the Future with Code
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=190&color=0:0F172A,50:1D4ED8,100:06B6D4&text=AVIJIT%20%2F%20DAGUR&fontSize=52&fontColor=FFFFFF&fontAlignY=50&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&height=210&section=header&color=0:080B18,35:172554,70:312E81,100:164E63&text=AVIJIT%20DAGUR&fontSize=58&fontColor=FFFFFF&fontFamily=DotGothic16&fontAlignY=45&animation=fadeIn&stroke=38BDF8&strokeWidth=2&desc=SOFTWARE%20ENGINEER%20%7C%20AI%20ENTHUSIAST&descSize=16&descColor=67E8F9&descAlignY=72" width="100%" />
 
 <br/>
 
@@ -11,11 +11,17 @@
 
 <br/><br/>
 
-<a href="https://www.linkedin.com/in/avijitdagur-ab28b2362"><img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/avijitdagur-ab28b2362">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 &nbsp;&nbsp;
-<a href="https://avijitdagurcse.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://avijitdagurcse.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 &nbsp;&nbsp;
-<a href="mailto:avijitdagur80@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:avijitdagur80@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 </div>
 
@@ -56,61 +62,59 @@ class AvijitDagur:
 
 <p align="center"><strong>01 / PROGRAMMING LANGUAGES</strong></p>
 
-<div align="center">
-
+<p align="center">
 <img height="48" src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-
-<br/><br/>
-
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-
-</div>
+</p>
 
 <br/>
 
 <p align="center"><strong>02 / FRONTEND DEVELOPMENT</strong></p>
 
-<div align="center">
-
+<p align="center">
 <img height="48" src="https://img.shields.io/badge/REACT-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-
-<br/><br/>
-
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-
-</div>
+</p>
 
 <br/>
 
-<p align="center"><strong>03 / AI & MACHINE LEARNING</strong></p>
+<p align="center"><strong>03 / BACKEND & DATABASE</strong></p>
 
-<div align="center">
+<p align="center">
+<img height="48" src="https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+&nbsp;&nbsp;&nbsp;
+<img height="48" src="https://img.shields.io/badge/MONGODB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
 
+<br/>
+
+<p align="center"><strong>04 / AI & MACHINE LEARNING</strong></p>
+
+<p align="center">
 <img height="48" src="https://img.shields.io/badge/ARTIFICIAL_INTELLIGENCE-6941C6?style=for-the-badge&logo=probot&logoColor=white" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/MACHINE_LEARNING-102230?style=for-the-badge&logo=scikitlearn&logoColor=orange" />
-
-</div>
+</p>
 
 <br/>
 
-<p align="center"><strong>04 / DEVELOPER TOOLS</strong></p>
+<p align="center"><strong>05 / DEVELOPER TOOLS</strong></p>
 
-<div align="center">
-
+<p align="center">
 <img height="48" src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-&nbsp;&nbsp;&nbsp;&nbsp;
+&nbsp;&nbsp;&nbsp;
 <img height="48" src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-
-</div>
+</p>
 
 ---
 
@@ -152,16 +156,22 @@ class AvijitDagur:
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/avijitdagur-ab28b2362"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/avijitdagur-ab28b2362">
+<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 &nbsp;&nbsp;
-<a href="https://avijitdagurcse.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://avijitdagurcse.vercel.app/">
+<img src="https://img.shields.io/badge/PORTFOLIO-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 &nbsp;&nbsp;
-<a href="mailto:avijitdagur80@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="mailto:avijitdagur80@gmail.com">
+<img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
 
 <br/><br/>
 
 ### ✨ THINK. BUILD. LEARN. EVOLVE.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0F172A,50:1D4ED8,100:06B6D4" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:080B18,35:172554,70:312E81,100:164E63" width="100%" />
 
 </div>
